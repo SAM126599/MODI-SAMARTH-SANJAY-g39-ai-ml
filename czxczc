@@ -1,0 +1,618 @@
+[33mcommit 15c129d6831939e1fabbac8025c73cc9a50f9364[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Samarth S. Modi <sam.modi5798@gmail.com>
+Date:   Mon May 25 12:32:26 2026 +0530
+
+    Multi-Agent AI Sys Assignmt for Saturday(23-05-26)
+    
+    Designed and developed an advanced Multi-Agent AI architecture capable of autonomous task orchestration, collaborative reasoning, shared memory management, validation pipelines, and intelligent report generation.
+    
+    This project demonstrates enterprise-level AI system design where specialized AI agents collaborate dynamically to solve complex analytical and research-driven tasks. The system integrates intelligent task decomposition, inter-agent communication, contextual memory sharing, validation mechanisms, and automated workflow execution.
+    
+    Key highlights include:
+    • Multi-Agent AI Orchestration
+    • Shared Context & Memory Architecture
+    • Autonomous Task Planning & Delegation
+    • AI-Powered Research and Analysis Pipelines
+    • Intelligent Validation & Error Detection
+    • Dynamic Report Generation
+    • Streamlit-Based Interactive Interface
+    • Scalable Agentic AI Workflow Design
+    
+    Built using:
+    Python • CrewAI • LangChain • ChromaDB • Streamlit • NLP • Generative AI • Autonomous Systems
+    
+    This project reflects practical implementation of modern Agentic AI systems inspired by enterprise-grade autonomous AI architectures used in advanced research, analytics, and intelligent automation platforms.
+    
+    Role: Data Scientist | AI Systems Engineer | Generative AI Developer
+    Using Below Tools,
+    # artificial-intelligence
+    # machine-learning
+    # data-science
+    # generative-ai
+    # multi-agent-system
+    # crewai
+    # langchain
+    # streamlit
+    # python
+    # nlp
+    # autonomous-agents
+    # ai-orchestration
+    # llm
+    # agentic-ai
+    # chromadb
+
+[33mcommit 32af93ae1c2f589f7e925ab6c7a17b1bfe520b7c[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Sun May 24 00:35:58 2026 +0530
+
+    Project-AI Voice Interact Sys for Email Automation
+    
+    🎤 Voice Email Mini Project — AI-Based Voice Communication & Email Automation
+    
+    An AI-powered mini project developed using Python that enables users to interact with email systems through voice commands and speech recognition technology.
+    This project combines Voice AI, Speech Processing, and Natural Language Processing (NLP) to create a smarter and more accessible email communication experience.
+    
+    The system converts spoken input into text, processes user commands intelligently, and automates email-related tasks in real time.
+    It demonstrates how modern AI technologies can simplify digital communication through hands-free interaction.
+    
+    🔍 Key Features
+    Voice-to-Text Conversion
+    Speech Recognition Integration
+    AI-based Email Command Processing
+    Hands-free Communication Workflow
+    Real-time Audio Processing
+    Intelligent User Interaction
+    NLP-enabled Text Handling
+    Simple and Interactive Automation System
+    🛠️ Technologies Used
+    Python
+    SpeechRecognition
+    NLP Concepts
+    Audio Processing
+    Machine Learning Fundamentals
+    Google Colab / Jupyter Notebook
+    📊 Project Highlights
+    Built a voice-enabled communication assistant
+    Implemented real-time speech processing workflows
+    Applied AI concepts for intelligent automation
+    Improved accessibility through voice interaction
+    Demonstrated practical integration of Voice AI and NLP
+    🚀 Analyst Perspective
+    
+    This project reflects capabilities in:
+    
+    Voice Analytics
+    AI-driven Automation
+    NLP & Speech Processing
+    Intelligent System Design
+    Human-Computer Interaction
+    Workflow Optimization
+    Analytical Thinking & Problem Solving
+    
+    A compact yet impactful implementation of artificial intelligence, where voice commands become intelligent digital actions, bridging human interaction and automated communication systems.
+
+[33mcommit 5eab97dec1738f124fcccf7bea73032f269ae288[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Sat May 23 20:35:51 2026 +0530
+
+    Voice Enabled Email asst Using Python with NLP....
+    
+    🎙️ Voice-Controlled Email Assistant — AI Powered Communication & Analytics System
+    
+    An intelligent Voice-Controlled Email Assistant developed using Python, Speech Recognition, and NLP technologies to automate email communication through voice interaction.
+    This project transforms spoken input into actionable email operations using artificial intelligence and real-time language processing.
+    
+    The system allows users to:
+    
+    Speak emails using voice commands
+    Convert speech to text using AI-based recognition
+    Process and analyze email content intelligently
+    Automate email drafting workflows
+    Improve accessibility and hands-free communication
+    
+    Designed as a modern communication analytics solution, this project demonstrates the integration of Voice AI, Natural Language Processing, and Automation Systems to create smarter digital interaction experiences.
+    
+    🔍 Key Features
+    Voice-to-Text Email Conversion
+    Speech Recognition Integration
+    AI-based Email Processing
+    Intelligent Command Interpretation
+    Hands-free Email Workflow
+    NLP Text Processing
+    Real-time Audio Handling
+    Interactive Communication Automation
+    🛠️ Technologies Used
+    Python
+    SpeechRecognition
+    NLP Techniques
+    Audio Processing
+    Machine Learning Concepts
+    Google Colab / Jupyter Notebook
+    📊 Project Highlights
+    Built an AI-driven voice interaction system
+    Applied speech recognition for real-time processing
+    Automated communication workflows using NLP
+    Demonstrated practical Voice AI implementation
+    Enhanced accessibility through intelligent automation
+    🚀 Analyst Perspective
+    
+    This project showcases expertise in:
+    
+    AI-based Communication Systems
+    Voice Analytics
+    NLP & Speech Processing
+    Intelligent Automation
+    Human-Computer Interaction
+    Data Processing & Workflow Optimization
+    Analytical Problem Solving
+    
+    A fusion of voice intelligence and automation, crafted to redefine how humans interact with digital communication systems through the power of artificial intelligence.
+
+[33mcommit 4eb73b9980552ae335999550de81091a9184e83a[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Sat May 23 20:03:48 2026 +0530
+
+    Multilingual Text Analysis &Visualization Features
+    
+    🌍 Multi-Language Email Detection — NLP Based Language Analytics System
+    
+    An intelligent NLP-powered system designed to detect and analyze multiple languages from email content using Python and Machine Learning techniques.
+    This project focuses on automated language identification, text preprocessing, and analytical visualization to improve multilingual communication management.
+    
+    The system can accurately identify languages such as:
+    
+    English
+    Spanish
+    French
+    Tamil
+    And other multilingual email content
+    
+    Built as a practical text analytics solution, this project demonstrates how Natural Language Processing can be used to streamline global communication systems and enhance multilingual data understanding.
+    
+    🔍 Key Features
+    Automatic Language Detection
+    NLP Text Preprocessing
+    Multilingual Email Analysis
+    Real-time Language Classification
+    Email Dataset Processing
+    Visualization of Detection Results
+    Analytical Insights using Charts & Graphs
+    Scalable Language Recognition Workflow
+    🛠️ Technologies Used
+    Python
+    Pandas
+    Matplotlib
+    LangDetect
+    NLP Techniques
+    Machine Learning Concepts
+    Google Colab / Jupyter Notebook
+    📊 Project Highlights
+    Applied NLP techniques for multilingual text analytics
+    Built an automated language recognition pipeline
+    Generated visual insights from email datasets
+    Improved understanding of multilingual communication patterns
+    Demonstrated practical AI applications in internationalization systems
+    🚀 Analyst Perspective
+    
+    This project showcases skills in:
+    
+    Data Analytics
+    NLP-based Text Processing
+    Language Intelligence Systems
+    Data Visualization
+    Pattern Recognition
+    AI-driven Automation
+    Analytical Problem Solving
+    
+    A modern analytical approach to multilingual communication, where artificial intelligence meets language understanding to simplify and enhance global email interactions.
+
+[33mcommit 5f6937e881a12120aa26b8819457a2dd7a940865[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Sat May 23 20:01:26 2026 +0530
+
+    Multilingual Text Analyze & Visualization Features
+    
+    🌍 Multi-Language Email Detection — NLP Based Language Analytics System
+    
+    An intelligent NLP-powered system designed to detect and analyze multiple languages from email content using Python and Machine Learning techniques.
+    This project focuses on automated language identification, text preprocessing, and analytical visualization to improve multilingual communication management.
+    
+    The system can accurately identify languages such as:
+    
+    English
+    Spanish
+    French
+    Tamil
+    And other multilingual email content
+    
+    Built as a practical text analytics solution, this project demonstrates how Natural Language Processing can be used to streamline global communication systems and enhance multilingual data understanding.
+    
+    🔍 Key Features
+    Automatic Language Detection
+    NLP Text Preprocessing
+    Multilingual Email Analysis
+    Real-time Language Classification
+    Email Dataset Processing
+    Visualization of Detection Results
+    Analytical Insights using Charts & Graphs
+    Scalable Language Recognition Workflow
+    🛠️ Technologies Used
+    Python
+    Pandas
+    Matplotlib
+    LangDetect
+    NLP Techniques
+    Machine Learning Concepts
+    Google Colab / Jupyter Notebook
+    📊 Project Highlights
+    Applied NLP techniques for multilingual text analytics
+    Built an automated language recognition pipeline
+    Generated visual insights from email datasets
+    Improved understanding of multilingual communication patterns
+    Demonstrated practical AI applications in internationalization systems
+    🚀 Analyst Perspective
+    
+    This project showcases skills in:
+    
+    Data Analytics
+    NLP-based Text Processing
+    Language Intelligence Systems
+    Data Visualization
+    Pattern Recognition
+    AI-driven Automation
+    Analytical Problem Solving
+    
+    A modern analytical approach to multilingual communication, where artificial intelligence meets language understanding to simplify and enhance global email interactions.
+
+[33mcommit 960dfd4a2c196da2f19e5547967ea209df93dc24[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Sat May 23 19:57:47 2026 +0530
+
+    AI-Email Asst with summarization & smart reply gen
+    
+    📧 EMail Assistant AI — Intelligent Email Analysis & Automation System
+    
+    An AI-powered Email Assistant built using Python and NLP techniques that helps users analyze, summarize, classify, and respond to emails intelligently.
+    This project demonstrates practical applications of Natural Language Processing (NLP), Machine Learning, and Email Automation in real-world communication systems.
+    
+    The system can:
+    
+    Detect email categories such as Spam, Work, Personal, and Important
+    Analyze sentiment (Positive, Negative, Neutral)
+    Generate concise summaries of long emails
+    Suggest smart AI-based replies
+    Process multilingual email content
+    Visualize email analytics using graphs and charts
+    
+    Designed as an end-to-end analytical solution, this project showcases how AI can improve productivity, automate repetitive communication tasks, and enhance digital workflow efficiency.
+    
+    🔍 Key Features
+    Email Classification using NLP
+    Sentiment Analysis
+    AI-based Email Summarization
+    Smart Reply Generation
+    Multi-language Detection
+    Data Visualization & Insights
+    Interactive Analytics Dashboard
+    Real-time Email Processing
+    🛠️ Technologies Used
+    Python
+    Pandas
+    Matplotlib
+    Scikit-learn
+    Transformers (Hugging Face)
+    NLP Techniques
+    Machine Learning
+    Google Colab / Jupyter Notebook
+    📊 Project Highlights
+    Applied analytical thinking to automate email workflows
+    Implemented NLP pipelines for intelligent text processing
+    Built visual insights for email behavior and trends
+    Demonstrated practical AI integration in communication systems
+    🚀 Analyst Perspective
+    
+    This project reflects strong capabilities in:
+    
+    Data Analysis
+    NLP-based Text Analytics
+    AI Workflow Automation
+    Insight Generation
+    Problem Solving
+    Data Visualization
+    Predictive & Intelligent Systems
+    
+    A blend of analytics and artificial intelligence crafted to transform traditional email management into a smarter, faster, and more intelligent experience.
+
+[33mcommit f9d118ea2c3de5c61d2b979a68a67bc0c74b5016[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Mon May 18 12:17:29 2026 +0530
+
+    Implemented AI Agent FAQ System in Python(16-5-26)
+    
+    1. Added AI Agent FAQ system implementation
+    2. Implemented FAQ chatbot using Python and ML
+    3. Completed AI Agent notebook with preprocessing and response generation
+    4. Added machine learning based FAQ assistant project
+    5. Updated AI Agent project with intelligent query handling And Visualizations
+    
+    This project focuses on developing an AI Agent system that answers frequently asked questions using intelligent response generation techniques. It includes data preprocessing, question handling, and automated response mechanisms to improve user interaction. The notebook demonstrates the implementation of AI concepts, logical workflows, and efficient query processing. Different Python libraries and machine learning techniques are used to enhance the chatbot’s performance. Overall, the project showcases how AI agents can automate communication and provide smart assistance in real-world applications.
+
+[33mcommit 6ea6486532d502217066fd1ece9f4f2a61237e7b[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Thu May 14 20:32:36 2026 +0530
+
+    Spotify Reccomondation System To Reccomend Song
+    
+    Projects for Reccomondation Systems....(02-05-2026)
+    I Used Dataset From Spotify To Do the, Spotify Music Recommendation System 🎵...
+    This project is a Python-based Spotify Music Recommendation System that combines Deep Learning and Machine Learning techniques to generate personalized song recommendations. The system analyzes music features such as danceability, energy, valence, and tempo to recommend similar tracks efficiently.
+    The project implements:-
+    1. Neural Collaborative Filtering (NCF)
+    2. Embedding-based recommendation models
+    3. Feedforward Neural Networks (MLP)
+    4. Cosine Similarity recommendation
+    5. K-Nearest Neighbors (KNN) recommendation system
+    6. Feature scaling and preprocessing using Scikit-learn
+    Features:-
+    1. Personalized music recommendations
+    2. Song-to-song similarity matching
+    3. Deep learning recommendation architecture
+    4. Efficient nearest-neighbor search
+    5. Audio feature analysis
+    6. Data preprocessing and normalization
+    7. Visualization of model performance and prediction errors
+    Technologies Used
+    1. Python
+    2. Pandas
+    3. NumPy
+    4. TensorFlow / Keras
+    5. Scikit-learn
+    6. Matplotlib
+    7. SciPy
+    8. Dataset Features
+    
+    The recommendation engine uses Spotify audio features such as:
+    Danceability
+    Energy
+    Valence
+    Tempo
+    Popularity metrics...
+    My Goal Is,
+    The main objective of this project is to explore how modern recommendation systems used in music streaming platforms like Spotify can be recreated using Machine Learning and Deep Learning models.
+    
+    ----->>>AI-powered Spotify music recommendation system using Deep Learning, embeddings, cosine similarity, and KNN algorithms.
+    
+    #Python #MachineLearning #DeepLearning #Spotify #RecommendationSystem #TensorFlow #AI #DataScience #Keras #ScikitLearn #MusicRecommendation
+
+[33mcommit 520c3a07a7578acda73bc72537a64b93a5fd2ded[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Tue May 12 23:47:41 2026 +0530
+
+    Assignment for Reccomondation Systems(30-4-2026)
+    
+    I Used Dataset From Spotify To Do the, Spotify Music Recommendation System 🎵...
+    This project is a Python-based Spotify Music Recommendation System that combines Deep Learning and Machine Learning techniques to generate personalized song recommendations. The system analyzes music features such as danceability, energy, valence, and tempo to recommend similar tracks efficiently.
+    The project implements:-
+    1. Neural Collaborative Filtering (NCF)
+    2. Embedding-based recommendation models
+    3. Feedforward Neural Networks (MLP)
+    4. Cosine Similarity recommendation
+    5. K-Nearest Neighbors (KNN) recommendation system
+    6. Feature scaling and preprocessing using Scikit-learn
+    Features:-
+    1. Personalized music recommendations
+    2. Song-to-song similarity matching
+    3. Deep learning recommendation architecture
+    4. Efficient nearest-neighbor search
+    5. Audio feature analysis
+    6. Data preprocessing and normalization
+    7. Visualization of model performance and prediction errors
+    Technologies Used
+    1. Python
+    2. Pandas
+    3. NumPy
+    4. TensorFlow / Keras
+    5. Scikit-learn
+    6. Matplotlib
+    7. SciPy
+    8. Dataset Features
+    
+    The recommendation engine uses Spotify audio features such as:
+    Danceability
+    Energy
+    Valence
+    Tempo
+    Popularity metrics...
+    My Goal Is,
+    The main objective of this project is to explore how modern recommendation systems used in music streaming platforms like Spotify can be recreated using Machine Learning and Deep Learning models.
+    ----->>>AI-powered Spotify music recommendation system using Deep Learning, embeddings, cosine similarity, and KNN algorithms.
+    
+    #Python #MachineLearning #DeepLearning #Spotify #RecommendationSystem #TensorFlow #AI #DataScience #Keras #ScikitLearn #MusicRecommendation
+
+[33mcommit 6cd8e79c316138e3e48b2a6a93d5a08e20cc78e5[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Sun Apr 26 15:22:46 2026 +0530
+
+    Assignment For the 23rd April 2026
+    
+    This project implements a complete machine learning pipeline on a dataset, including data preprocessing, visualization, and model building.
+    It involves cleaning the data, handling missing values, and analyzing patterns using graphs.
+    Various features are selected and transformed to improve model performance.
+    A suitable machine learning algorithm is applied to train and test the model.
+    The model is evaluated using appropriate metrics to ensure accuracy and reliability.
+    Overall, the project demonstrates practical application of data analysis and predictive modeling.
+
+[33mcommit c45f49bb051ad3215787dadcd925086302794397[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Sun Apr 26 15:07:43 2026 +0530
+
+    Project For Spotify Song's Reccomendation System
+    
+    📌 Project Title:--
+    Spotify Data Analysis and Machine Learning Model
+    
+    
+    📖 Description:--
+    This project focuses on analyzing Spotify dataset features and applying machine learning techniques to extract meaningful insights and predictions. The workflow includes data preprocessing, exploratory data analysis (EDA), feature engineering, model building, and performance evaluation. The goal is to understand patterns in music data such as popularity, audio features, and user preferences, and to build predictive models based on these attributes.
+    
+    ⚙️ Key Features:--
+    Data cleaning and preprocessing (handling missing values, formatting, encoding)
+    Exploratory Data Analysis using visualizations
+    Feature selection and transformation
+    Implementation of machine learning models
+    Model evaluation using appropriate metrics
+    Insights generation from Spotify dataset
+    🛠️ Technologies Used:--
+    Python
+    Pandas, NumPy
+    Matplotlib, Seaborn
+    Scikit-learn
+    🚀 Workflow:--
+    Data Preprocessing
+    Cleaned raw dataset
+    Handled null values and inconsistencies
+    Data Visualization
+    Generated graphs to understand trends and correlations
+    Model Building:-
+    Applied machine learning algorithms
+    Trained and tested models
+    Evaluation:-
+    Measured performance using accuracy and other metrics
+    Checked for overfitting/underfitting
+    
+    
+    📊 Results:--
+    The model provides insights into Spotify music trends and predicts outcomes based on audio features. Performance evaluation ensures the model is reliable and generalizable.
+
+[33mcommit c74013c332c8c4dc1cb44287a88385124b85366f[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Wed Apr 22 19:09:50 2026 +0530
+
+    Add files via upload
+    
+    ###Explainability AI (XAI), With Sample data of Diabeties Patients,
+    
+    This project focuses on predicting diabetes using machine learning and making the results easy to understand with Explainable AI (XAI). It uses the PIMA Indians Diabetes dataset, which includes medical features like glucose level, BMI, blood pressure, and age.
+    
+    A Random Forest Classifier is trained to predict whether a person has diabetes or not. After training, the model’s performance is evaluated using accuracy and other metrics.
+    
+    To make the model transparent, SHAP is used to show overall feature importance and how each feature affects predictions. LIME is also applied to explain individual predictions for specific patients.
+    
+    These explainability techniques help in understanding the model’s decisions, which is especially important in healthcare. The project demonstrates how AI can be both accurate and interpretable, improving trust and usability in real-world applications.
+
+[33mcommit 02fe1638a31d0002384a47ca1a335c55fe0eeeb7[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Tue Apr 14 22:28:10 2026 +0530
+
+    Assignment for 13-04-2026 (Loss Function, Optimization, Rgularization.)
+    
+    1. Mean Squared Error (MSE)
+    -->>This code cleans price columns by removing ₹ and commas, then converts them into numeric values for analysis.
+    -->>It calculates MSE to measure the average squared difference between actual price and discounted price.
+    2. Log Loss
+    -->>This code extracts numeric ratings, removes invalid values, and converts them into binary classes (rating > 4 or not).
+    -->>It computes Log Loss to evaluate how well predicted probabilities match the actual classification.
+    3. Linear Regression (Gradient Descent Concept)
+    -->>This code cleans discount percentage and rating data, then trains a linear regression model using discount as input.
+    -->>It learns the relationship between discount and rating and outputs the coefficient showing their impact.
+    4. Neural Network (Adam Optimizer)
+    -->>This code uses a neural network model (MLPRegressor) with the Adam optimizer to learn patterns in the dataset.
+    -->>Adam improves training speed by adjusting learning rates automatically during optimization.
+    5. Ridge Regression (L2 Regularization)
+    -->>This code applies Ridge regression, which adds a penalty to large coefficients to prevent overfitting.
+    -->>It helps the model generalize better by controlling the influence of the discount feature.
+    6. Lasso Regression (L1 Regularization)
+    -->>This code applies Lasso regression, which can shrink some coefficients to zero.
+    -->>It performs feature selection by keeping only the most important features affecting ratings.
+
+[33mcommit 64aca7f6e6a6be90c1833fb9666684c0d15907ed[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Tue Apr 14 20:36:41 2026 +0530
+
+    Add files via upload
+    
+    📊 1. Skewness (Actual Price)
+    1. In your Amazon dataset, skewness shows whether product prices are mostly low or high.
+    2. If positive → many low-priced products with few expensive ones; if negative → more high-priced products.
+    📈 2. Kurtosis (Actual Price)
+    1. Kurtosis tells whether your dataset has extreme price outliers (very costly products).
+    2. High kurtosis → few products have very high prices; low kurtosis → prices are more evenly distributed.
+    📊 Standard Deviation (std) in My Dataset---
+    1. Standard deviation shows how much product prices vary from the average price in your Amazon dataset.
+    2. High std → prices vary a lot (cheap + expensive items), Low std → prices are mostly similar.
+
+[33mcommit 513934ba738c75157c16b63541781130d004cd37[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Sat Apr 4 23:25:28 2026 +0530
+
+    Add files via upload
+    
+    This project uses an Amazon dataset to build a customer churn prediction model using machine learning. It includes data preprocessing, cleaning, exploratory data analysis, and feature engineering to prepare the dataset, followed by handling class imbalance using SMOTE. A Random Forest Classifier is trained to predict whether a customer will churn, and the model is evaluated using accuracy and confusion matrix while ensuring no overfitting or underfitting. The project demonstrates how data-driven techniques can help identify customer behavior and improve retention strategies.
+
+[33mcommit 8c8e0042cdfbb2dab512f4d5cfc2c61767bcb697[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Sat Apr 4 11:09:13 2026 +0530
+
+    Add files via upload
+    
+    In this Assignment i used RandomForestClassifier for churn prediction & To find Accuracy of my dataset...
+    i got the accuracy as 0.9965. But
+    It may also be caused by data leakage or improper preprocessing (like applying SMOTE before splitting), making the model see similar data in both training and testing....
+
+[33mcommit db2993df21a9e69657c9c2ddd31b99b9221623ba[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Sat Apr 4 11:05:51 2026 +0530
+
+    This is my today's assignment (Date:- 3/4/2026)
+
+[33mcommit 830ae54a2f8f62020dfdb6bfad7d178d7c9e8ba2[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Sat Apr 4 11:04:38 2026 +0530
+
+    Add files via upload
+    
+    In this Assignment i used RandomForestClassifier for churn prediction & To find Accuracy of my dataset...
+    i got the accuracy as 0.9965. But
+    It may also be caused by data leakage or improper preprocessing (like applying SMOTE before splitting), making the model see similar data in both training and testing....
+
+[33mcommit fa15998fcd73e85aea0a6b9c602ada00c9ee09a6[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Thu Apr 2 10:23:37 2026 +0530
+
+    Add files via upload
+
+[33mcommit cafa40ac24e06c1528b790024e612e3add0dca3b[m
+Author: SAM126599 <sam.modi5798@gmail.com>
+Date:   Tue Mar 31 00:00:00 2026 +0530
+
+    Add files via upload
+
+[33mcommit b13b328171da70272104cc9493a3c360968d4d10[m
+Author: SURE Trust REPO MANAGER <168708757+suretrust-repo-management@users.noreply.github.com>
+Date:   Wed Mar 25 21:39:41 2026 +0530
+
+    Added folder
+
+[33mcommit a99a7ae6162a6a3ae3b03bc07b5ce1b468d7c99d[m
+Author: SURE Trust REPO MANAGER <168708757+suretrust-repo-management@users.noreply.github.com>
+Date:   Wed Mar 25 21:39:39 2026 +0530
+
+    Added folder
+
+[33mcommit a82972b0ea2d5a80d07ad156547ba3e2e4ddfceb[m
+Author: SURE Trust REPO MANAGER <168708757+suretrust-repo-management@users.noreply.github.com>
+Date:   Wed Mar 25 21:39:36 2026 +0530
+
+    Added folder
+
+[33mcommit e69dd81eb62753a10d02a1273fdbae762a705c3e[m
+Author: SURE Trust REPO MANAGER <168708757+suretrust-repo-management@users.noreply.github.com>
+Date:   Wed Mar 25 21:39:34 2026 +0530
+
+    Added folder
+
+[33mcommit 4494cadd16c66923d8b062cb89cd1d596fe2ed57[m
+Author: SURE Trust REPO MANAGER <168708757+suretrust-repo-management@users.noreply.github.com>
+Date:   Wed Mar 25 21:39:25 2026 +0530
+
+    Initial commit
